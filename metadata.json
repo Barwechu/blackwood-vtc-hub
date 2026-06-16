@@ -1,0 +1,6 @@
+{
+  "name": "Blackwood Logistics Hub",
+  "description": "Virtual trucking company platform for Euro Truck Simulator 2 featuring real-time job logs, live telemetry, interactive dispatch tracker, and recruitment workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
